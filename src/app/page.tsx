@@ -118,7 +118,7 @@ export default async function Home() {
                 Haidi
               </h2>
               <p className="font-body-lg text-body-lg text-white/80 mb-8 leading-relaxed">
-                HAIDI, the Hub for Artificial Intelligence and Disability Inclusion in Africa, is the continent's first dedicated coordination
+                HAIDI, the Hub for Artificial Intelligence and Disability Inclusion in Africa, is the continent&apos;s first dedicated coordination
                  platform for disability-inclusive AI. It exists to close the disability data gap, help inclusive innovations grow, and make
                   sure disability rights have a place in national and regional AI policy.Led by the Maseno Centre for Applied AI (MCAAI) with 
                   partners across Africa, HAIDI works through three mutually reinforcing pillars.
