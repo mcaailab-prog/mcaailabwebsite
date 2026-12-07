@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import EventsSection from "./EventsSection";
 import PublicationsSection from "./PublicationsSection";
 import "./haidi-home.css";
@@ -53,10 +54,10 @@ const PARTNERS = [
 ];
 
 const PRINCIPALS = [
-  { img: IMG.ld, imgClass: "", name: "Dr. Lilian Wanzare", role: "Lead Principal Investigator - MCAAI", bio: "Dr. Lilian Wanzare is a Lecturer and Chair of the Department of Computer Science at Maseno University and Research Lead at the Maseno Centre for Applied Artificial Intelligence (MCAAI). Her research focuses on Artificial Intelligence (AI), Machine Learning, and Natural Language Processing (NLP), with particular emphasis on developing language technologies for underserved African languages and applying AI to challenges in agriculture, education, and health. She leads research initiatives advancing Kenyan Sign Language (KSL) technologies, inclusive AI, and the development of locally relevant language datasets and models. Through these initiatives, she contributes to strengthening disability-inclusive AI research, multidisciplinary collaboration, community engagement, and AI capacity development across Africa. Dr. Wanzare has served as Principal Investigator on several research projects supported by the Gates Foundation, the International Development Research Centre (IDRC), and the Artificial Intelligence for Development (AI4D) programme. Her work promotes African-led AI innovation, equitable access to language technologies, and the translation of research into practical solutions with meaningful societal impact." },
-  { img: IMG.bernard, imgClass: "offset-down", name: "Bernard Chiira", role: "Principal Investigator - AT4D", bio: "Bernard Chiira is a globally recognized leader, investor and advisor in digital accessibility, inclusive technology ecosystems, assistive tech innovation, and disability-inclusive AI. As the CEO of AT4D and co-founder of Innovate Now, he has shaped Africa’s most impactful disability innovation ecosystem. Bernard brings nearly two decades of experience in startup innovation ecosystem development, digital accessibility, public-private partnerships, inclusive policy influence, and startup venture support. He is a trusted voice at high-level forums and think tanks including Wilton Park, Africa AI Summit, British Council Going Global, and the Equitable AI Alliance." },
-  { img: IMG.jerry, imgClass: "offset-down-chris", name: "Jerry John Kponyo", role: "Principal Investigator - RAIL", bio: "Prof. Jerry John Kponyo is the Principal Investigator of the Responsible AI Lab II (RAIL) in Ghana. Director of the Office of Grants and Research at the Kwame Nkrumah University of Science and Technology (KNUST) and former Dean of the Faculty of Electrical and Computer Engineering, he leads the Quantum Computing and Assistive Technologies Laboratory and has published over 80 articles in AI, IoT, and intelligent systems. He is also Co-Founder of the Responsible AI Network (RAIN) Africa, a KNUST–TUM Germany collaboration. RAIL works to deepen how responsible AI is developed and applied across computer, biomedical, agricultural, and ecological sciences, strengthening researcher capacity in energy, health, food security, and assistive technology for the continent's most vulnerable communities while expanding participation of women in technology through outreach to pre-tertiary schools." },
-  { img: IMG.chris, imgClass: "offset-down-chris", name: "Chris Harrison", role: "Principal Investigator - NSF", bio: "Chris Harrison is a researcher and advocate for inclusive data practices and partner engagement across the ADDN network. His work focuses on ensuring that data-driven solutions are accessible and beneficial to people with disabilities." },
+  { img: IMG.ld, width: 1080, height: 720, imgClass: "", name: "Dr. Lilian Wanzare", role: "Lead Principal Investigator - MCAAI", bio: "Dr. Lilian Wanzare is a Lecturer and Chair of the Department of Computer Science at Maseno University and Research Lead at the Maseno Centre for Applied Artificial Intelligence (MCAAI). Her research focuses on Artificial Intelligence (AI), Machine Learning, and Natural Language Processing (NLP), with particular emphasis on developing language technologies for underserved African languages and applying AI to challenges in agriculture, education, and health. She leads research initiatives advancing Kenyan Sign Language (KSL) technologies, inclusive AI, and the development of locally relevant language datasets and models. Through these initiatives, she contributes to strengthening disability-inclusive AI research, multidisciplinary collaboration, community engagement, and AI capacity development across Africa. Dr. Wanzare has served as Principal Investigator on several research projects supported by the Gates Foundation, the International Development Research Centre (IDRC), and the Artificial Intelligence for Development (AI4D) programme. Her work promotes African-led AI innovation, equitable access to language technologies, and the translation of research into practical solutions with meaningful societal impact." },
+  { img: IMG.bernard, width: 1080, height: 1080, imgClass: "offset-down", name: "Bernard Chiira", role: "Principal Investigator - AT4D", bio: "Bernard Chiira is a globally recognized leader, investor and advisor in digital accessibility, inclusive technology ecosystems, assistive tech innovation, and disability-inclusive AI. As the CEO of AT4D and co-founder of Innovate Now, he has shaped Africa’s most impactful disability innovation ecosystem. Bernard brings nearly two decades of experience in startup innovation ecosystem development, digital accessibility, public-private partnerships, inclusive policy influence, and startup venture support. He is a trusted voice at high-level forums and think tanks including Wilton Park, Africa AI Summit, British Council Going Global, and the Equitable AI Alliance." },
+  { img: IMG.jerry, width: 1000, height: 1000, imgClass: "offset-down-chris", name: "Jerry John Kponyo", role: "Principal Investigator - RAIL", bio: "Prof. Jerry John Kponyo is the Principal Investigator of the Responsible AI Lab II (RAIL) in Ghana. Director of the Office of Grants and Research at the Kwame Nkrumah University of Science and Technology (KNUST) and former Dean of the Faculty of Electrical and Computer Engineering, he leads the Quantum Computing and Assistive Technologies Laboratory and has published over 80 articles in AI, IoT, and intelligent systems. He is also Co-Founder of the Responsible AI Network (RAIN) Africa, a KNUST–TUM Germany collaboration. RAIL works to deepen how responsible AI is developed and applied across computer, biomedical, agricultural, and ecological sciences, strengthening researcher capacity in energy, health, food security, and assistive technology for the continent's most vulnerable communities while expanding participation of women in technology through outreach to pre-tertiary schools." },
+  { img: IMG.chris, width: 462, height: 477, imgClass: "offset-down-chris", name: "Chris Harrison", role: "Principal Investigator - NSF", bio: "Chris Harrison is a researcher and advocate for inclusive data practices and partner engagement across the ADDN network. His work focuses on ensuring that data-driven solutions are accessible and beneficial to people with disabilities." },
 ];
 
 const CTA_CARDS = [
@@ -140,7 +141,7 @@ export default function HaidiHome() {
       <nav className="main-nav">
         <div className="container nav-inner">
           <a className="nav-logo" href="#hero">
-            <img src={IMG.logo} alt="ADDN Logo" />
+            <Image src={IMG.logo} alt="ADDN Logo" width={13079} height={4120} />
           </a>
           <ul className="nav-links">
             <li><a href="#problem">The Problem</a></li>
@@ -189,7 +190,7 @@ export default function HaidiHome() {
           </div>
 
           <div className="hero-img-wrap">
-            <img src={IMG.hero} alt="ADDN launch" />
+            <Image src={IMG.hero} alt="ADDN launch" width={2258} height={1430} />
             <div className="hero-img-caption">ADDN · Enhancing Inclusiveness with AI</div>
           </div>
         </div>
@@ -371,7 +372,7 @@ export default function HaidiHome() {
             <div className="principal-grid">
               {PRINCIPALS.map((person, index) => (
                 <div className="principal-card" key={person.name}>
-                  <img className={person.imgClass} src={person.img} alt={person.name} />
+                  <Image className={person.imgClass} src={person.img} alt={person.name} width={person.width} height={person.height} />
                   <div className="principal-card-body">
                     <div>
                       <h4>{person.name}</h4>
@@ -424,13 +425,13 @@ export default function HaidiHome() {
             <div className="sponsors-col">
               <div className="sponsors-label">Founding Partners</div>
               <div className="sponsors-card">
-                <img src={IMG.sponsorFounding} alt="Maseno University, MCAAI, Next Step Foundation, Assistive Technologies for Disability Trust" />
+                <Image src={IMG.sponsorFounding} alt="Maseno University, MCAAI, Next Step Foundation, Assistive Technologies for Disability Trust" width={1986} height={268} />
               </div>
             </div>
             <div className="sponsors-col">
               <div className="sponsors-label">Funders &amp; Supporters</div>
               <div className="sponsors-card">
-                <img src={IMG.sponsorFunders} alt="AI4D Africa, Foreign Commonwealth & Development Office, IDRC-CRDI Canada, Universidade de Cabo Verde" />
+                <Image src={IMG.sponsorFunders} alt="AI4D Africa, Foreign Commonwealth & Development Office, IDRC-CRDI Canada, Universidade de Cabo Verde" width={1526} height={293} />
               </div>
             </div>
           </div>
