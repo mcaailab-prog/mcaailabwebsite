@@ -51,30 +51,6 @@ const researchWorkProjects: {
     theme: { primary: '#123a6b', secondary: '#2d7d66' }
   },
   {
-    slug: 'ai4d-hub-for-ai-and-disability-inclusion',
-    title: 'AI4D Hub for AI and Disability Inclusion',
-    shortTitle: 'AI4D Hub',
-    subtitle: 'Africa-wide coordination for disability-inclusive AI',
-    status: 'Active',
-    startDate: '2026',
-    endDate: '2028',
-    focus: ['Disability Inclusion', 'Responsible AI', 'Data Governance', 'Innovation Ecosystems'],
-    description:
-      'The AI4D Hub for AI and Disability Inclusion is a continent-wide coordination platform that promotes disability-inclusive AI across the full AI lifecycle. It brings together researchers, innovators, policymakers, disability advocates and institutions to advance datasets, coordination, governance frameworks and inclusive AI ecosystems for persons with disabilities in Africa.',
-    outcome:
-      'The Hub intends to build a stronger, more ethical and inclusive AI ecosystem capable of improving outcomes for persons with disabilities while reducing bias, exclusion and data gaps in African technology systems.',
-    lead: 'Dr. Lilian Wanzare',
-    members: ['Dr. Lilian Wanzare', 'Jerry John Kponyo', 'Maseno University team', 'Kwame Nkrumah University of Science and Technology partners'],
-    funders: ['IDRC', 'AI4D Funders Collaborative', 'FCDO', 'Sida', 'Community Jameel'],
-    links: [
-      { label: 'HAIDI platform', href: '/projects/haidi' },
-      { label: 'IDRC Project Page', href: 'https://idrc-crdi.ca/en/what-we-do/projects-we-support/project/ai4d-hub-ai-and-disability-inclusion' },
-      { label: 'AI4D Project Page', href: 'https://www.ai4d.ai/projects/hub-for-ai-and-disability-inclusion' },
-      { label: 'Project Website', href: 'https://haidiai4d.org/' }
-    ],
-    theme: { primary: '#0d3b66', secondary: '#2a9d8f' }
-  },
-  {
     slug: 'mozilla-common-voice-alternative-language-data-licenses',
     title: 'Mozilla Common Voice funded Project: Piloting Alternative Language Data Licenses',
     shortTitle: 'Common Voice Licensing',

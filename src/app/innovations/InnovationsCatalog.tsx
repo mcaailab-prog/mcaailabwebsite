@@ -55,7 +55,7 @@ export default function InnovationsCatalog({ products }: { products: InnovationC
               Explore our innovations
             </h2>
             <p className="mt-3 max-w-2xl text-body-md text-on-surface-variant">
-              Search products by name, category, or capability, then open a detail page to learn more.
+              Search products by name, category, or capability to learn more.
             </p>
           </div>
           <p aria-live="polite" className="shrink-0 text-sm font-semibold text-on-surface-variant">

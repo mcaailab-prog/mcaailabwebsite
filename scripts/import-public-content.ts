@@ -20,6 +20,18 @@ async function run() {
     throw new Error('Could not connect to MongoDB');
   }
 
+  const removedAi4dProjects = await Project.deleteMany({
+    slug: {
+      $in: [
+        'ai4d-hub-for-ai-and-disability-inclusion',
+        'ai4d-hub-ai-disability-inclusion',
+      ],
+    },
+  });
+  if (removedAi4dProjects.deletedCount > 0) {
+    console.log(`Removed ${removedAi4dProjects.deletedCount} duplicate AI4D Hub project record(s)`);
+  }
+
   await Project.updateMany(
     { slug: { $nin: PUBLIC_PROJECT_SLUGS } },
     { $set: { is_published: false } },

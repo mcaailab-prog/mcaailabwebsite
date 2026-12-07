@@ -30,6 +30,7 @@ export interface IProject extends Document {
   funder_names: string[];
   links: IProjectLink[];
   is_published: boolean;
+  is_featured: boolean;
   order: number;
   research_areas: mongoose.Types.ObjectId[];
   team_members: mongoose.Types.ObjectId[];
@@ -64,6 +65,7 @@ const projectSchema = new Schema<IProject>({
     href: { type: String, default: '' },
   }],
   is_published: { type: Boolean, default: true },
+  is_featured: { type: Boolean, default: false },
   order: { type: Number, default: 0 },
   research_areas: [{ type: Schema.Types.ObjectId, ref: 'ResearchArea' }],
   team_members: [{ type: Schema.Types.ObjectId, ref: 'TeamMember' }],

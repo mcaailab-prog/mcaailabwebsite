@@ -140,6 +140,7 @@ export const adminResources: Record<string, AdminResource> = {
       { name: 'funder_names', label: 'Funders', type: 'list', hint: 'One name per line' },
       { name: 'links', label: 'Publications / social / website links', type: 'links' },
       { name: 'order', label: 'Display order', type: 'number' },
+      { name: 'is_featured', label: 'Feature in projects spotlight (HAIDI reserves 1 of 3 spots)', type: 'checkbox', defaultValue: false },
       { name: 'is_published', label: 'Show on public site', type: 'checkbox' },
     ],
   },

@@ -53,12 +53,18 @@ export type ProjectType = {
   id: string;
   title: string;
   slug: string;
+  subtitle?: string | null;
+  short_title?: string | null;
   description?: string | null;
   sector?: string | null;
   status?: string | null;
   start_date?: string | null;
   end_date?: string | null;
   cover_image?: string | null;
+  focus?: string[];
+  is_published?: boolean;
+  is_featured?: boolean;
+  order?: number;
   research_areas?: ResearchAreaType[];
   team_members?: TeamMemberType[];
   partners?: PartnerType[];

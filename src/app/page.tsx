@@ -112,22 +112,23 @@ export default async function Home() {
 
             <div className="lg:w-1/2 p-8 lg:p-20 relative z-10 flex flex-col justify-center">
               <div className="font-label-sm text-label-sm text-university-gold mb-6 uppercase tracking-widest font-bold">
-                Innovation Spotlight
+                project Spotlight
               </div>
               <h2 className="font-headline-lg text-headline-lg text-white mb-6">
-                AI4KSL
+                Haidi
               </h2>
               <p className="font-body-lg text-body-lg text-white/80 mb-8 leading-relaxed">
-                Our AI4KSL initiative builds an AI-powered avatar system translating spoken
-                English into Kenyan Sign Language using twenty thousand videos to enhance
-                inclusive education and workplace accessibility.
+                HAIDI, the Hub for Artificial Intelligence and Disability Inclusion in Africa, is the continent's first dedicated coordination
+                 platform for disability-inclusive AI. It exists to close the disability data gap, help inclusive innovations grow, and make
+                  sure disability rights have a place in national and regional AI policy.Led by the Maseno Centre for Applied AI (MCAAI) with 
+                  partners across Africa, HAIDI works through three mutually reinforcing pillars.
               </p>
               <div>
                 <Link
-                  href="/projects"
+                  href="/projects/haidi"
                   className="inline-flex items-center gap-2 bg-mcaai-green text-white px-8 py-4 rounded-lg font-body-md font-bold hover:bg-mcaai-green/90 transition-all"
                 >
-                  Learn About AI4KSL
+                  Learn About HAIDI
                   <FaArrowRight />
                 </Link>
               </div>
@@ -135,8 +136,8 @@ export default async function Home() {
 
             <div className="lg:w-1/2 relative min-h-[400px] bg-mcaai-teal/20 flex items-center justify-center">
               <Image
-                src="https://res.cloudinary.com/daecietav/image/upload/v1753200174/research_dgtrss.jpg"
-                alt="AI4KSL initiative"
+                src="https://res.cloudinary.com/daecietav/image/upload/v1796584755/dee_oagedl.png"
+                alt="HAIDI initiative"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 unoptimized
