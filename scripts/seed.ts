@@ -366,7 +366,7 @@ const partners: SeedPartner[] = [
   {
     name: "IDRC",
     logo: "", website: "",
-    description: "Funder of the AI4D Hub for AI and Disability Inclusion project (2026-2028).",
+    description: "Supports HAIDI and disability-inclusive AI initiatives (2026-2028).",
     partner_type: "funding", order: 8
   },
   {
@@ -408,7 +408,7 @@ const partners: SeedPartner[] = [
   {
     name: "Data Science Africa",
     logo: "", website: "",
-    description: "Funder of the AI4D Hub for AI and Disability Inclusion project (2026-2027).",
+    description: "Supports HAIDI and disability-inclusive AI initiatives (2026-2027).",
     partner_type: "funding", order: 15
   },
   {
@@ -565,14 +565,6 @@ const projects: SeedProject[] = [
     description: `Developing a cross-lingual transformer-based text-to-speech system with learned prosody conditioning, supporting Dholuo-text-to-Swahili-speech synthesis and Swahili-text-to-Dholuo-speech synthesis.`,
     sector: "speech_technology", status: "active", cover_image: "",
     team_members: ["starnley-odiwuor", "dr-vivian-oloo", "valary-otieno"], partners: ["ACTS"]
-  },
-  {
-    title: "AI4D Hub for AI and Disability Inclusion",
-    slug: "ai4d-hub-ai-disability-inclusion",
-    description: `Combined initiative for AI and disability inclusion research and practice, spanning the IDRC-funded 'AI4D Hub for AI and Disability Inclusion' (2026-2028) and the Data Science Africa-funded 'AI for Disability Inclusion' project (2026-2027) — treated as a single project per MCAAI's confirmation that these are the same initiative.`,
-    sector: "disability", status: "active", start_date: "2026-01-01", end_date: "2028-12-31", cover_image: "",
-    team_members: [], partners: ["IDRC", "Data Science Africa"],
-    _flag: "No individual Principal Investigator or team member was named for this project in the source documents."
   },
   {
     title: "ASR Collaboration with Eva",

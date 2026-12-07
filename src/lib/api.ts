@@ -88,6 +88,7 @@ export interface ProjectType {
   funder_names?: string[];
   links?: { label: string; href: string }[];
   is_published?: boolean;
+  is_featured?: boolean;
   order?: number;
   research_areas: ResearchAreaType[];
   team_members: TeamMemberType[];

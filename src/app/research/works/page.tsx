@@ -13,16 +13,6 @@ const researchWorkProjects = [
     theme: { primary: '#123a6b', secondary: '#2d7d66' },
   },
   {
-    slug: 'ai4d-hub-for-ai-and-disability-inclusion',
-    title: 'AI4D Hub for AI and Disability Inclusion',
-    shortTitle: 'AI4D Hub',
-    subtitle: 'Africa-wide coordination for disability-inclusive AI',
-    status: 'Active',
-    startDate: '2026',
-    focus: ['Disability Inclusion', 'Responsible AI', 'Data Governance', 'Innovation Ecosystems'],
-    theme: { primary: '#0d3b66', secondary: '#2a9d8f' },
-  },
-  {
     slug: 'mozilla-common-voice-alternative-language-data-licenses',
     title: 'Mozilla Common Voice funded Project: Piloting Alternative Language Data Licenses',
     shortTitle: 'Common Voice Licensing',
@@ -114,7 +104,7 @@ export default function ResearchWorksPage() {
 
         <p className="max-w-4xl text-[15px] leading-7 text-on-surface-variant md:text-[17px] md:leading-8">
           MCAAI’s research portfolio brings together language technologies, disability inclusion,
-          data governance and community-led AI systems. These eight projects represent the core
+          data governance and community-led AI systems. These seven projects represent the core
           programmes driving our work across research, implementation and responsible innovation.
         </p>
       </section>

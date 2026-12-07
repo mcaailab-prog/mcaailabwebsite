@@ -1,6 +1,5 @@
 export const PUBLIC_PROJECT_SLUGS = [
   'acts-ai4d-dholuo-project',
-  'ai4d-hub-for-ai-and-disability-inclusion',
   'mozilla-common-voice-alternative-language-data-licenses',
   'african-next-voices-pilot-data-collection-in-kenya',
   'ai4ksl-bridging-language-barrier-using-ai-for-kenyan-sign-language',
@@ -34,36 +33,8 @@ export const importProjects = [
       { label: 'Project Profile', href: 'https://mcaai.maseno.ac.ke/' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/company/maseno-centre-for-applied-artificial-intelligence/' },
     ],
+    is_featured: true,
     order: 1,
-  },
-  {
-    slug: 'ai4d-hub-for-ai-and-disability-inclusion',
-    title: 'AI4D Hub for AI and Disability Inclusion',
-    short_title: 'AI4D Hub',
-    subtitle: 'Africa-wide coordination for disability-inclusive AI',
-    status: 'Active',
-    start_date: '2026-01-01',
-    end_date: '2028-12-31',
-    sector: 'disability',
-    focus: ['Disability Inclusion', 'Responsible AI', 'Data Governance', 'Innovation Ecosystems'],
-    description:
-      'The AI4D Hub for AI and Disability Inclusion is a continent-wide coordination platform that promotes disability-inclusive AI across the full AI lifecycle. It brings together researchers, innovators, policymakers, disability advocates and institutions to advance datasets, coordination, governance frameworks and inclusive AI ecosystems for persons with disabilities in Africa.',
-    outcome: {
-      aim: 'Build an inclusive AI ecosystem that improves outcomes for persons with disabilities across Africa.',
-      context: 'Fragmented efforts and lack of coordinated funding and datasets have limited disability-inclusive AI progress across African institutions.',
-      tasks: 'Coordinate partners, document best practices, develop shared datasets, run capacity-building activities and pilot inclusive technologies.',
-      success: 'A Hub that enables collaborative projects, shared datasets and policy influence leading to demonstrable improvements in accessibility and inclusion.',
-    },
-    lead_name: 'Dr. Lilian Wanzare',
-    member_names: ['Dr. Lilian Wanzare', 'Jerry John Kponyo', 'Maseno University team', 'Kwame Nkrumah University of Science and Technology partners'],
-    funder_names: ['IDRC', 'AI4D Funders Collaborative', 'FCDO', 'Sida', 'Community Jameel'],
-    links: [
-      { label: 'HAIDI platform', href: '/projects/haidi' },
-      { label: 'IDRC Project Page', href: 'https://idrc-crdi.ca/en/what-we-do/projects-we-support/project/ai4d-hub-ai-and-disability-inclusion' },
-      { label: 'AI4D Project Page', href: 'https://www.ai4d.ai/projects/hub-for-ai-and-disability-inclusion' },
-      { label: 'Project Website', href: 'https://haidiai4d.org/' },
-    ],
-    order: 2,
   },
   {
     slug: 'mozilla-common-voice-alternative-language-data-licenses',
@@ -147,6 +118,7 @@ export const importProjects = [
       { label: 'Maseno University Feature', href: 'https://www.maseno.ac.ke/node/1850' },
       { label: 'Second Demo', href: 'https://www.youtube.com/watch?v=oH046ATSWtU' },
     ],
+    is_featured: true,
     order: 5,
   },
   {
